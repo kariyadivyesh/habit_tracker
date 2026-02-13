@@ -1,0 +1,4 @@
+storePassword=@Divu2006
+keyPassword=@Divu2006
+keyAlias=habitaura
+storeFile=habitaura_keystore.jks
